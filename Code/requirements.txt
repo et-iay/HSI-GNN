@@ -1,0 +1,11 @@
+# 请根据服务器CUDA版本从PyTorch官网安装匹配的torch构建。
+torch>=2.1
+torch-geometric>=2.4
+rdkit>=2023.9
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+matplotlib>=3.7
+tqdm>=4.66
+pytest>=7.4
+
